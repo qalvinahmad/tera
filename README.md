@@ -15,10 +15,11 @@
 
 ## Screens
 
-<p align="center">
-<img src="assets/screen-2.png" width="410" alt="Review">
-<img src="assets/screen-3.png" width="410" alt="Agreement">
-</p>
+| | |
+|---|---|
+| ![Projects and their progress](assets/previews/preview-1.png) | ![Labelling a report](assets/previews/preview-2.png) |
+| ![Agreement between people](assets/previews/preview-3.png) | ![Choosing the better summary](assets/previews/preview-4.png) |
+| ![Marking sounds in a recording](assets/previews/preview-5.png) | ![Locked dataset versions](assets/previews/preview-6.png) |
 
 ## Stack
 
